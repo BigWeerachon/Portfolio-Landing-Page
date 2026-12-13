@@ -343,7 +343,7 @@ this.ctx=g.context(()=>{
     .fromTo(lgs,{y:90,opacity:0,rotateX:mm?0:12,scale:.94},{y:0,opacity:1,rotateX:0,scale:1,stagger:.08,ease:"power3.out",duration:.8},.2);
   {const lo=g.timeline({scrollTrigger:{trigger:"#clients",start:"top top",end:"bottom bottom",scrub:true}});lo.to({},{duration:.45});
   lo.fromTo("#clients .h2",{scale:1},{scale:1.15,ease:"none",immediateRender:false,},.45).fromTo("#clients .h2 .ln",{xPercent:0,yPercent:0,opacity:1},{xPercent:-30,opacity:0,ease:"none",immediateRender:false,},.45).fromTo("#clients .clk .ln",{yPercent:0,opacity:1},{yPercent:-60,opacity:0,ease:"none",immediateRender:false,},.45)
-    .fromTo("#clients .lgs",{opacity:1,y:0},{opacity:0,y:-70,ease:"none",immediateRender:false},.45);}
+    .fromTo("#clients .lgs",{opacity:1,y:0},{opacity:0,y:-70,ease:"none",immediateRender:false},.45).fromTo("#clients .ltabs",{opacity:1,y:0},{opacity:0,y:-50,ease:"none",immediateRender:false},.4);}
  }
  const nt=g.from(".note",{y:-400,rotate:(i)=>i%2?25:-25,opacity:0,stagger:.15,duration:1.1,ease:"back.out(1.4)",paused:true}); const io=new IntersectionObserver(es=>{ if(es.some(x=>x.isIntersecting)){nt.play();io.disconnect();} },{threshold:.25}); io.observe(document.getElementById("pile"));
 });
