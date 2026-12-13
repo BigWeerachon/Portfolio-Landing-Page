@@ -655,12 +655,12 @@ html[lang=th] .crows dt{letter-spacing:0;font-size:13px}
 var sec=document.getElementById('cases');if(!sec)return;
 sec.querySelectorAll('.ctab').forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.c;
 sec.querySelectorAll('.ctab').forEach(function(x){x.classList.toggle('on',x===b)});
-sec.querySelectorAll('.cpanel').forEach(function(x){x.classList.toggle('on',x.dataset.c===c)});fit();});});
-function fit(){var st=sec.querySelector('.csstage');st.style.top='0px';var h=st.offsetHeight,v=innerHeight;st.style.top=Math.min(0,v-h)+'px';sec.style.height=(h+v*.9)+'px';}
+sec.querySelectorAll('.cpanel').forEach(function(x){x.classList.toggle('on',x.dataset.c===c)});fit();window.ScrollTrigger&&ScrollTrigger.refresh();});});
+function fit(){var st=sec.querySelector('.csstage');st.style.top='0px';var h=st.offsetHeight,v=innerHeight;st.style.top=Math.min(0,v-h)+'px';sec.style.height=(h+v*1.1)+'px';}
 fit();addEventListener('load',function(){fit();window.ScrollTrigger&&ScrollTrigger.refresh()});addEventListener('resize',fit);
 function go(){if(!window.gsap||!window.ScrollTrigger)return setTimeout(go,100);
-gsap.from("#cases .cshd>*,#cases .cpanels",{y:40,opacity:0,stagger:.08,duration:.9,ease:"power3.out",scrollTrigger:{trigger:"#cases",start:"top 75%"}});
-gsap.fromTo("#cases .cshd,#cases .cpanels",{opacity:1,y:0},{opacity:0,y:-60,ease:"none",immediateRender:false,scrollTrigger:{trigger:"#cases",start:function(){return "bottom "+(innerHeight*1.35)+"px"},end:"bottom bottom",scrub:true,invalidateOnRefresh:true}});}
+gsap.from("#cases .cshd>*,#cases .cimgw,#cases .ctext",{y:40,opacity:0,stagger:.08,duration:.9,ease:"power3.out",scrollTrigger:{trigger:"#cases",start:"top 75%"}});
+gsap.fromTo("#cases .cshd,#cases .cpanels",{opacity:1,y:0},{opacity:0,y:-60,ease:"none",immediateRender:false,scrollTrigger:{trigger:"#cases",start:function(){return "bottom "+(innerHeight*1.18)+"px"},end:"bottom bottom",scrub:true,invalidateOnRefresh:true}});}
 if(document.readyState==="complete")go();else addEventListener("load",go)})();</script>
 </body>
 </html>
