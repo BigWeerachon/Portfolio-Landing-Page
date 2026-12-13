@@ -534,7 +534,7 @@ if(document.readyState==="complete")go();else addEventListener("load",go)})();</
 <script>(function(){function fit(){var a=document.getElementById('about');if(!a)return;var st=a.querySelector('.abstage');st.style.top='0px';var h=st.offsetHeight,v=innerHeight;st.style.top=Math.min(0,v-h)+'px';a.style.height=(h+v*.9)+'px';}
 fit();addEventListener('load',function(){fit();window.ScrollTrigger&&ScrollTrigger.refresh()});addEventListener('resize',fit);
 function go(){if(!window.gsap||!window.ScrollTrigger)return setTimeout(go,100);
-gsap.fromTo("#about .abw",{opacity:1,y:0},{opacity:0,y:-60,ease:"none",immediateRender:false,scrollTrigger:{trigger:"#about",start:function(){return "bottom "+(innerHeight*1.35)+"px"},end:"bottom bottom",scrub:true,invalidateOnRefresh:true}});}
+gsap.fromTo("#about .abhd,#about .abw",{opacity:1,y:0},{opacity:0,y:-60,ease:"none",immediateRender:false,scrollTrigger:{trigger:"#about",start:function(){return "bottom "+(innerHeight*1.35)+"px"},end:"bottom bottom",scrub:true,invalidateOnRefresh:true}});}
 if(document.readyState==="complete")go();else addEventListener("load",go)})();</script>
 <style id="about2">
 #about .abstage{flex-direction:column;justify-content:center}
