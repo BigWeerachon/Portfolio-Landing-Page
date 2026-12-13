@@ -24,6 +24,7 @@
 <script src="assets/js/gsap.min.js"></script>
 <script src="assets/js/ScrollTrigger.min.js"></script>
 <script src="assets/js/lenis.min.js"></script>
+<script>(function(){try{history.scrollRestoration="manual"}catch(e){}var nav=(performance.getEntriesByType&&performance.getEntriesByType("navigation")[0]||{}).type,keep=false;try{keep=sessionStorage.getItem("keepPos")==="1";sessionStorage.removeItem("keepPos")}catch(e){}window.__keep=keep;if(nav==="reload"&&!keep){if(location.hash)history.replaceState(null,"",location.pathname+location.search);window.__toTop=true;window.scrollTo(0,0)}})();</script>
 </head>
 <body>
 
@@ -481,7 +482,8 @@ new Portfolio().componentDidMount();</script>
 <style id="lgbal">#clients .lg img{width:var(--w)!important;height:auto!important;max-width:100%!important;max-height:none!important}@media (max-width:760px){#clients .lg img{width:calc(var(--w)*.8)!important;max-height:52px!important;object-fit:contain}}</style>
 <style id="pyear">.ptype{margin-bottom:6px!important}.pyear{display:block;font-size:14px;font-weight:600;color:#7C4DEB;margin-bottom:22px;letter-spacing:.02em}</style>
 <script>(function(){function r(){var th=document.documentElement.lang==='th',o=th?543:0;document.querySelectorAll('.pyear').forEach(function(e){var a=+e.dataset.y1,b=+e.dataset.y2;e.textContent=(a+o)+(b>0?' – '+(b+o):b<0?(th?' – ปัจจุบัน':' – Present'):'')})}r();new MutationObserver(r).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();</script>
-<script>(function(){var q=matchMedia("(max-width:900px)"),m=q.matches,t;function c(){clearTimeout(t);t=setTimeout(function(){if(q.matches!==m){var el=[].slice.call(document.querySelectorAll("section[id]")).filter(function(x){var r=x.getBoundingClientRect();return r.top<=innerHeight/2&&r.bottom>innerHeight/2})[0];if(el)history.replaceState(null,"","#"+el.id);location.reload()}},250)}q.addEventListener?q.addEventListener("change",c):q.addListener(c)})();</script>
+<script>(function(){var q=matchMedia("(max-width:900px)"),m=q.matches,t;function c(){clearTimeout(t);t=setTimeout(function(){if(q.matches!==m){var el=[].slice.call(document.querySelectorAll("section[id]")).filter(function(x){var r=x.getBoundingClientRect();return r.top<=innerHeight/2&&r.bottom>innerHeight/2})[0];if(el)history.replaceState(null,"","#"+el.id);try{sessionStorage.setItem("keepPos","1")}catch(e){}location.reload()}},250)}q.addEventListener?q.addEventListener("change",c):q.addListener(c)})();</script>
 <style id="chipend">@media (max-width:900px){.pnav ol{box-sizing:content-box!important}}</style>
+<script>if(window.__keep&&location.hash){addEventListener("load",function(){setTimeout(function(){var el=document.querySelector(location.hash);if(el)window.scrollTo(0,el.getBoundingClientRect().top+scrollY)},80)})}if(window.__toTop){var _t=function(){window.scrollTo(0,0);try{var l=(window.app&&window.app.lenis)||null;l&&l.scrollTo(0,{immediate:true})}catch(e){}};_t();addEventListener("load",function(){_t();setTimeout(_t,50)})}</script>
 </body>
 </html>
