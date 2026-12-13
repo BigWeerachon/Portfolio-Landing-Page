@@ -319,7 +319,7 @@ this.ctx=g.context(()=>{
  window.addEventListener("load",()=>ST.refresh()); try{let rt,lh=document.body.scrollHeight;new ResizeObserver(()=>{const h=document.body.scrollHeight;if(Math.abs(h-lh)<2)return;lh=h;clearTimeout(rt);rt=setTimeout(()=>ST.refresh(),180);}).observe(document.body);}catch(e){} const cs=$$(".case");
  const big=innerWidth>760&&innerHeight>620; const slots=$$(".cslot");
  const fitSticky=()=>{ if(!mm)return; const pn=document.querySelector(".pnav"); const t0=(pn?pn.getBoundingClientRect().height:120)+8;
-   slots.forEach(sl=>{ const h=sl.offsetHeight; sl.style.top=Math.round(Math.min(t0,innerHeight-h-12))+"px"; }); };
+   slots.forEach((sl,k)=>{ const h=sl.offsetHeight,t=Math.round(Math.min(t0,innerHeight-h-12)); sl.style.top=t+"px"; sl.style.setProperty("margin-bottom",(k<slots.length-1?Math.max(20,Math.ceil(innerHeight-t-h)+40):20)+"px","important"); }); };
  fitSticky(); window.addEventListener("resize",fitSticky); ST.addEventListener("refreshInit",fitSticky);
  cs.forEach((c,k)=>{
   const el=[c.querySelector(".cnum"),c.querySelector(".ptitle"),c.querySelector(".ptype"),...c.querySelectorAll(".pbul li")], im=c.querySelector(".cimg img");
