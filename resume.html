@@ -75,7 +75,7 @@ html[lang=th] .kick{letter-spacing:.02em}
   <h1><span data-i18n="title">Resume</span></h1>
  </header>
  <a href="assets/resume/Weerachon_Kammoon_Resume.pdf" data-pdf target="_blank" rel="noopener" class="reveal" aria-label="Open the resume PDF">
-  <img class="sheet" id="sheet" src="assets/resume/resume.webp?v=3" srcset="assets/resume/resume-1000.webp?v=3 1000w, assets/resume/resume.webp?v=3 1820w" sizes="(max-width:920px) 100vw, 880px" width="1820" height="2574" alt="Resume of Weerachon Kammoon, Product Owner / Senior UX/UI Designer: profile, experience at Jabjai, Jupiter Professional Services, Virtual Link Solutions, Codediva and E.S.M. Solution, core skills, tools and education.">
+  <img class="sheet" id="sheet" src="assets/resume/resume.webp?v=2" srcset="assets/resume/resume-1000.webp?v=2 1000w, assets/resume/resume.webp?v=2 1820w" sizes="(max-width:920px) 100vw, 880px" width="1820" height="2574" alt="Resume of Weerachon Kammoon, Product Owner / Senior UX/UI Designer: profile, experience at Jabjai, Jupiter Professional Services, Virtual Link Solutions, Codediva and E.S.M. Solution, core skills, tools and education.">
  </a>
  <div class="actions reveal">
   <a class="btn pri" href="assets/resume/Weerachon_Kammoon_Resume.pdf" data-pdf download><span data-i18n="dl">Download PDF</span></a>
@@ -85,7 +85,7 @@ html[lang=th] .kick{letter-spacing:.02em}
 <script>
 const T={en:{back:"Back to portfolio",backs:"Portfolio",dl:"Download PDF",kick:"Weerachon Kammoon",title:"Resume",contact:"Contact me"},
 th:{back:"กลับไปหน้าพอร์ต",backs:"พอร์ตโฟลิโอ",dl:"ดาวน์โหลด PDF",kick:"วีรชน คำมูล",title:"เรซูเม่",contact:"ติดต่อ"}};
-const R={en:{src:"assets/resume/resume.webp?v=3",set:"assets/resume/resume-1000.webp?v=3 1000w, assets/resume/resume.webp?v=3 1820w",pdf:"assets/resume/Weerachon_Kammoon_Resume.pdf"},th:{src:"assets/resume/resume-th.webp?v=3",set:"assets/resume/resume-th-1000.webp?v=3 1000w, assets/resume/resume-th.webp?v=3 1820w",pdf:"assets/resume/Weerachon_Kammoon_Resume_TH.pdf"}};
+const R={en:{src:"assets/resume/resume.webp?v=2",set:"assets/resume/resume-1000.webp?v=2 1000w, assets/resume/resume.webp?v=2 1820w",pdf:"assets/resume/Weerachon_Kammoon_Resume.pdf"},th:{src:"assets/resume/resume-th.webp?v=2",set:"assets/resume/resume-th-1000.webp?v=2 1000w, assets/resume/resume-th.webp?v=2 1820w",pdf:"assets/resume/Weerachon_Kammoon_Resume_TH.pdf"}};
 function setDoc(l){const r=R[l]||R.en,im=document.getElementById('sheet');im.srcset=r.set;im.src=r.src;document.querySelectorAll('[data-pdf]').forEach(a=>a.href=r.pdf);}
 function setLang(l){setDoc(l);document.querySelectorAll('[data-i18n]').forEach(e=>{const v=T[l][e.dataset.i18n];if(v)e.textContent=v});document.querySelectorAll('#lgb b').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.documentElement.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
 document.getElementById('lgb').addEventListener('click',()=>setLang(document.documentElement.lang==='th'?'en':'th'));
